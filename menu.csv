@@ -1,34 +1,34 @@
-Week,Day,Meal,Item,Appetizer,Entree,Sides,Dessert,HolidayGif
+﻿Week,Day,Meal,Item,Appetizer,Entree,Sides,Dessert,HolidayGif
 1,Sun,Breakfast,"Oatmeal 
 Scrambled Eggs ",,,,,
-1,Sun,Lunch,,Cole Slaw ,"Crab Cake ?
+1,Sun,Lunch,,Cole Slaw ,"Crab Cake ❤
 Beef Stew 
-Turkey & Swiss Sandwich ?
+Turkey & Swiss Sandwich ❤
 Crispy Oriental Chicken Salad ","Roasted Red Potatoes 
 Mashed Potatoes 
 Peas & Pearl Onions 
 Steamed Broccoli ",,
 1,Sun,Dinner,,Chicken Pot Pie Soup ,"Meatball Sub 
-Turkey & Swiss Sandwich ?
+Turkey & Swiss Sandwich ❤
 Crispy Oriental Chicken Salad 
-Herb Baked Fish ?","Onion Rings 
+Herb Baked Fish ❤","Onion Rings 
 Steamed Broccoli 
 Mashed Potatoes ",Key Lime Pie,
 1,Mon,Breakfast,"Oatmeal 
 Eggs to Order 
 Cream Chipped Beef ",,,,,
 1,Mon,Lunch,,Cauliflower Cheese Soup ,"Italian Sausage w/Peppers & Onions 
-Chicken Salad Sandwich ?
+Chicken Salad Sandwich ❤
 Turkey Chef Salad 
-Herb Baked Chicken ?","Macaroni Salad 
+Herb Baked Chicken ❤","Macaroni Salad 
 Green Beans 
 Mashed Sweet Potatoes ",,
 1,Mon,Dinner,,"Spinach & Egg Salad 
 Cauliflower Cheese Soup ","Apple Butter Pork Tenderloin 
-Flounder Florentine ?
-Chicken Salad Sandwich ?
+Flounder Florentine ❤
+Chicken Salad Sandwich ❤
 Turkey Chef Salad 
-Herb Baked Fish ?","Biscuit 
+Herb Baked Fish ❤","Biscuit 
 Mashed Sweet Potatoes 
 Roasted Parmesan Zucchini 
 Green Beans ",Cherry Pie,
@@ -38,16 +38,16 @@ Strawberry Pancakes
 Breakfast Sausage ",,,,,
 1,Tue,Lunch,,Minestrone Soup ,"Ham & Pepperoni Stromboli 
 Italian Sub 
-Salmon Salad ?
-Herb Baked Chicken ?","Sidewinder Fries 
+Salmon Salad ❤
+Herb Baked Chicken ❤","Sidewinder Fries 
 Buttered Carrots 
 Mashed Potatoes ",,
 1,Tue,Dinner,,"Waldorf Salad 
-Minestrone Soup ","Chicken Parmesan over Pasta ?
+Minestrone Soup ","Chicken Parmesan over Pasta ❤
 Swedish Meatballs over Pasta 
 Italian Sub 
-Salmon Salad ?
-Herb Baked Fish ?","Garlic Herb Rotini 
+Salmon Salad ❤
+Herb Baked Fish ❤","Garlic Herb Rotini 
 Mashed Potatoes 
 Asparagus in Brown Butter 
 Buttered Carrots ",Lemon Blueberry Cake,
@@ -55,17 +55,17 @@ Buttered Carrots ",Lemon Blueberry Cake,
 Scrambled Eggs 
 Breakfast Potatoes ",,,,,
 1,Wed,Lunch,,Loaded Potato Soup ,"Sloppy Joe 
-Seafood Salad Platter ?
-Harvest Salad w/Chicken ?
-Herb Baked Fish ?","Corn Nuggets 
+Seafood Salad Platter ❤
+Harvest Salad w/Chicken ❤
+Herb Baked Fish ❤","Corn Nuggets 
 Green Peas 
 Mashed Sweet Potatoes ",,
 1,Wed,Dinner,,"Red Beet Eggs 
 Loaded Potato Soup ","Meatloaf w/Gravy 
 Fried Flounder 
-Seafood Salad Platter ?
-Harvest Salad w/Chicken ?
-Herb Baked Chicken ?","Garlic Mashed Potatoes 
+Seafood Salad Platter ❤
+Harvest Salad w/Chicken ❤
+Herb Baked Chicken ❤","Garlic Mashed Potatoes 
 Mashed Sweet Potatoes 
 Buttered Corn 
 Green Peas ",Applesauce Pie,
@@ -75,30 +75,30 @@ Cinnamon French Toast
 Bacon ",,,,,
 1,Thu,Lunch,,Beef Vegetable Soup ,"Hot Turkey Sandwich w/Gravy 
 Chili Dog w/Cheese 
-Berry Almond Chicken Salad ?
-Herb Baked Fish ?","Steamed Cauliflower 
+Berry Almond Chicken Salad ❤
+Herb Baked Fish ❤","Steamed Cauliflower 
 Mashed Potatoes ",,
 1,Thu,Dinner,,"Creamy Cucumber Slaw 
 Beef Vegetable Soup ","BBQ Baked Pork Ribs 
-Honey Garlic Chicken Thigh ?
+Honey Garlic Chicken Thigh ❤
 Chili Dog w/Cheese 
-Berry Almond Chicken Salad ?
-Herb Baked Chicken ?","Twice Baked Potato Casserole 
+Berry Almond Chicken Salad ❤
+Herb Baked Chicken ❤","Twice Baked Potato Casserole 
 Mashed Potatoes 
 Bacon Green Beans 
 Steamed Cauliflower ",Mini Cherry Cheesecake,
 1,Fri,Breakfast,"Oatmeal 
 Eggs to Order 
 Sausage Patty ",,,,,
-1,Fri,Lunch,,Maryland Crab Soup ,"Mac & Cheese Entr�e 
-Grilled Chicken Sandwich ?
+1,Fri,Lunch,,Maryland Crab Soup ,"Mac & Cheese Entrée 
+Grilled Chicken Sandwich ❤
 BLT Salad ","Stewed Tomatoes 
 Roasted Squash Blend 
 Mashed Sweet Potatoes ",,
 1,Fri,Dinner,,"Red Pepper Hummus Plate 
-Maryland Crab Soup ","Spaghetti w/Meat Sauce ?
-Margarita Shrimp over Pasta ?
-Grilled Chicken Sandwich ?
+Maryland Crab Soup ","Spaghetti w/Meat Sauce ❤
+Margarita Shrimp over Pasta ❤
+Grilled Chicken Sandwich ❤
 BLT Salad ","Garlic Bread 
 Mashed Sweet Potatoes 
 Italian Vegetable Blend 
@@ -106,47 +106,47 @@ Roasted Squash Blend ",Banana Bread,
 1,Sat,Breakfast,"Oatmeal 
 Scrambled Eggs 
 Grilled Ham ",,,,,
-1,Sat,Lunch,,Split Pea Soup w/Ham ,"Chili ?
-Tuna Salad Sandwich ?
-Shrimp Caesar Salad ?","Cornbread 
+1,Sat,Lunch,,Split Pea Soup w/Ham ,"Chili ❤
+Tuna Salad Sandwich ❤
+Shrimp Caesar Salad ❤","Cornbread 
 Buttered Corn 
 Mashed Potatoes ",,
 1,Sat,Dinner,,"Antipasto Salad 
-Split Pea Soup w/Ham ","French Onion Pork Chop ?
-Chicken Cacciatore over Rice ?
-Tuna Salad Sandwich ?
-Shrimp Caesar Salad ?","Rice Pilaf 
+Split Pea Soup w/Ham ","French Onion Pork Chop ❤
+Chicken Cacciatore over Rice ❤
+Tuna Salad Sandwich ❤
+Shrimp Caesar Salad ❤","Rice Pilaf 
 Mashed Potatoes 
 California Vegetable Blend 
 Buttered Corn ",Peach Pie,
 2,Sun,Breakfast,"Oatmeal 
 Scrambled Eggs ",,,,,
-2,Sun,Lunch,,Ambrosia Salad ,"Roast Beef w/Gravy ?
+2,Sun,Lunch,,Ambrosia Salad ,"Roast Beef w/Gravy ❤
 Tilapia w/Garlic Lemon Herb Sauce 
 Ham & Swiss Sandwich 
-Oriental Shrimp Salad ?","Loaded Mashed Potatoes 
+Oriental Shrimp Salad ❤","Loaded Mashed Potatoes 
 Mashed Sweet Potatoes 
 Parslied Carrots 
 Steamed Broccoli ",,
 2,Sun,Dinner,,Bacon Corn Chowder ,"Chicken Tenders 
 Ham & Swiss Sandwich 
-Oriental Shrimp Salad ?
-Herb Baked Chicken ?","Tater Tots 
+Oriental Shrimp Salad ❤
+Herb Baked Chicken ❤","Tater Tots 
 Steamed Broccoli 
 Mashed Sweet Potatoes ",Lemon Meringue Pie,
 2,Mon,Breakfast,"Oatmeal 
 Eggs to Order 
 Cream Chipped Beef ",,,,,
 2,Mon,Lunch,,Garden Vegetable Soup ,"Alabama White Pulled Pork Sandwich 
-Chicken Salad Platter ?
+Chicken Salad Platter ❤
 Turkey Chef Salad 
-Herb Roasted Pork ?","Baked Beans 
+Herb Roasted Pork ❤","Baked Beans 
 Green Beans 
 Mashed Potatoes ",,
 2,Mon,Dinner,,"Asian Cole Slaw 
 Garden Vegetable Soup ","Asian Pepper Steak over Rice 
-Sweet & Sour Shrimp ?
-Chicken Salad Platter ?
+Sweet & Sour Shrimp ❤
+Chicken Salad Platter ❤
 Turkey Chef Salad ","White Rice 
 Mashed Potatoes 
 Oriental Vegetable Blend 
@@ -158,15 +158,15 @@ Blueberry Pancakes
 Breakfast Sausage ",,,,,
 2,Tue,Lunch,,Cream of Tomato Soup ,"Grilled Cheese w/Bacon 
 Turkey & Provolone Sandwich 
-Salmon Salad ?
-Herb Baked Chicken ?","Onion Rings 
+Salmon Salad ❤
+Herb Baked Chicken ❤","Onion Rings 
 Buttered Carrots 
 Mashed Sweet Potatoes ",,
 2,Tue,Dinner,,"Pear Salad 
 Cream of Tomato Soup ","Homemade Lasagna 
 Cheese Manicotti w/Spinach Alfredo 
 Turkey & Provolone Sandwich 
-Salmon Salad ?","Garlic Bread 
+Salmon Salad ❤","Garlic Bread 
 Mashed Sweet Potatoes 
 Roasted Brussels Sprouts 
 Buttered Carrots ",Frosted Spice Cake,
@@ -174,16 +174,16 @@ Buttered Carrots ",Frosted Spice Cake,
 Scrambled Eggs 
 Breakfast Potatoes ",,,,,
 2,Wed,Lunch,,Beef Rice Soup ,"Reuben Sandwich 
-Seafood Salad on Croissant ?
-Harvest Salad w/Chicken ?
-Herb Baked Chicken ?","Potato Salad 
+Seafood Salad on Croissant ❤
+Harvest Salad w/Chicken ❤
+Herb Baked Chicken ❤","Potato Salad 
 Green Peas 
 Mashed Potatoes ",,
 2,Wed,Dinner,,"Creamy Fruited Jello 
-Beef Rice Soup ","Pork & Sauerkraut ?
-Baked Haddock in Lemon Butter ?
-Seafood Salad on Croissant ?
-Harvest Salad w/Chicken ?","Mashed Potatoes 
+Beef Rice Soup ","Pork & Sauerkraut ❤
+Baked Haddock in Lemon Butter ❤
+Seafood Salad on Croissant ❤
+Harvest Salad w/Chicken ❤","Mashed Potatoes 
 Steamed Cauliflower 
 Green Peas ",Peanut Butter Pie,
 2,Thu,Breakfast,"Oatmeal 
@@ -192,15 +192,15 @@ Cinnamon French Toast
 Bacon ",,,,,
 2,Thu,Lunch,,Italian Wedding Soup ,"Monte Cristo Sandwich 
 Hot Dog 
-Balsamic Chicken Salad ?
-Herb Baked Fish ?","Homefried Potatoes 
+Balsamic Chicken Salad ❤
+Herb Baked Fish ❤","Homefried Potatoes 
 Lemon Herbed Asparagus 
 Mashed Sweet Potatoes ",,
 2,Thu,Dinner,,"Fresh Pineapple 
 Italian Wedding Soup ","Cheeseburger 
 Bourbon Glazed Chicken Thigh 
 Hot Dog 
-Balsamic Chicken Salad ?","Sidewinder Fries 
+Balsamic Chicken Salad ❤","Sidewinder Fries 
 Mashed Sweet Potatoes 
 Lemon Herbed Asparagus ",Chocolate Chip Cookie Pie,
 2,Fri,Breakfast,"Oatmeal 
@@ -216,30 +216,30 @@ Fruit Cup ",,
 2,Sat,Breakfast,"Oatmeal 
 Scrambled Eggs 
 Sausage Gravy & Biscuit ",,,,,
-2,Sat,Lunch,,New England Clam Chowder ,"Steak Quesadilla ?
-Egg Salad Sandwich ?
+2,Sat,Lunch,,New England Clam Chowder ,"Steak Quesadilla ❤
+Egg Salad Sandwich ❤
 Chicken Caesar Salad 
-Herb Baked Chicken ?","Guacamole 
+Herb Baked Chicken ❤","Guacamole 
 Buttered Corn 
 Mashed Sweet Potatoes ",,
 2,Sat,Dinner,,"Roasted Root Vegetable Salad 
 New England Clam Chowder ","Polish Kielbasa w/Peppers & Onions 
-Garlic Butter Shrimp ?
-Egg Salad Sandwich ?
+Garlic Butter Shrimp ❤
+Egg Salad Sandwich ❤
 Chicken Caesar Salad ","Haluski 
 Mashed Sweet Potatoes 
 Buttered Corn ",Fruits of the Forest Pie,
 3,Sun,Breakfast,"Oatmeal 
 Scrambled Eggs ",,,,,
-3,Sun,Lunch,,Red Potato Salad ,"Stuffed Flounder ?
-Chicken Florentine ?
-Turkey & Swiss Sandwich ?
+3,Sun,Lunch,,Red Potato Salad ,"Stuffed Flounder ❤
+Chicken Florentine ❤
+Turkey & Swiss Sandwich ❤
 Crispy Oriental Chicken Salad ","Wild Rice Blend 
 Mashed Potatoes 
 Stewed Tomatoes 
 Steamed Broccoli ",,
-3,Sun,Dinner,,Chicken Orzo Soup ,"Mrs. Leader's Quiche Lorraine ?
-Turkey & Swiss Sandwich ?
+3,Sun,Dinner,,Chicken Orzo Soup ,"Mrs. Leader's Quiche Lorraine ❤
+Turkey & Swiss Sandwich ❤
 Crispy Oriental Chicken Salad ","Creamed Peas 
 Steamed Broccoli 
 Mashed Potatoes ",Yellow Cake w/Chocolate Frosting,
@@ -247,15 +247,15 @@ Mashed Potatoes ",Yellow Cake w/Chocolate Frosting,
 Eggs to Order 
 Cream Chipped Beef ",,,,,
 3,Mon,Lunch,,Cream of Spinach Soup ,"Grilled Pastrami & Swiss on Rye 
-Chicken Salad Sandwich ?
+Chicken Salad Sandwich ❤
 Turkey Chef Salad 
-Herb Baked Chicken ?","Cole Slaw 
+Herb Baked Chicken ❤","Cole Slaw 
 Buttered Carrots 
 Mashed Sweet Potatoes ",,
 3,Mon,Dinner,,"Spinach & Egg Salad 
-Cream of Spinach Soup ","Apple Glazed Pork Chop ?
-Pecan Crusted Tilapia ?
-Chicken Salad Sandwich ?
+Cream of Spinach Soup ","Apple Glazed Pork Chop ❤
+Pecan Crusted Tilapia ❤
+Chicken Salad Sandwich ❤
 Turkey Chef Salad ","Twice Baked Potato Casserole 
 Mashed Sweet Potatoes 
 Collard Greens w/Bacon & Onions 
@@ -266,15 +266,15 @@ Pancakes
 Breakfast Sausage ",,,,,
 3,Tue,Lunch,,Beef Barley Soup ,"Creamy Chicken Stew 
 Italian Sub 
-Salmon Salad ?
-Herb Baked Chicken ?","Cheddar Biscuit 
+Salmon Salad ❤
+Herb Baked Chicken ❤","Cheddar Biscuit 
 Green Beans 
 Mashed Potatoes ",,
 3,Tue,Dinner,,"Waldorf Salad 
 Beef Barley Soup ","Meat Ravioli 
-Orange Glazed Chicken Thigh ?
+Orange Glazed Chicken Thigh ❤
 Italian Sub 
-Salmon Salad ?","Garlic Bread 
+Salmon Salad ❤","Garlic Bread 
 Mashed Potatoes 
 Corn Pudding 
 Green Beans ",Cream Cheese Brownies,
@@ -282,16 +282,16 @@ Green Beans ",Cream Cheese Brownies,
 Scrambled Eggs 
 Breakfast Potatoes ",,,,,
 3,Wed,Lunch,,Chicken Corn Soup ,"Patty Melt 
-Seafood Salad Sandwich ?
-Harvest Salad w/Chicken ?
+Seafood Salad Sandwich ❤
+Harvest Salad w/Chicken ❤
 Hamburger ","Sidewinder Fries 
 Steamed Cauliflower 
 Mashed Sweet Potatoes ",,
 3,Wed,Dinner,,"Red Beet Eggs 
 Chicken Corn Soup ","Maple Glazed Ham 
 Taco Salad 
-Seafood Salad Sandwich ?
-Harvest Salad w/Chicken ?","Rice Pilaf 
+Seafood Salad Sandwich ❤
+Harvest Salad w/Chicken ❤","Rice Pilaf 
 Mashed Sweet Potatoes 
 Sauteed Spinach 
 Refried Beans 
@@ -303,7 +303,7 @@ Bacon ",,,,,
 3,Thu,Lunch,,Ham & Bean Soup ,"Chili Dog w/Cheese 
 BBQ Pulled Pork Sandwich 
 Apple Cranberry Spinach Salad w/Chicken 
-Herb Baked Chicken ?","Sweet Potato Fries 
+Herb Baked Chicken ❤","Sweet Potato Fries 
 Green Peas 
 Mashed Potatoes ",,
 3,Thu,Dinner,,"Creamy Cucumber Slaw 
@@ -317,13 +317,13 @@ Green Peas ",Pumpkin Pie,
 3,Fri,Breakfast,"Oatmeal 
 Eggs to Order 
 Sausage Patty ",,,,,newyears.gif
-3,Fri,Lunch,,Red Pepper Hummus Plate ,"Pork & Sauerkraut ?
+3,Fri,Lunch,,Red Pepper Hummus Plate ,"Pork & Sauerkraut ❤
 Chicken Cordon Bleu ","Black Eyed Peas 
 Buttered Beets 
 Asparagus in Brown Butter 
 Mashed Potatoes ",,
 3,Fri,Dinner,,Cream of Potato Soup ,"Ham Salad Sandwich 
-Grilled Chicken Sandwich ?
+Grilled Chicken Sandwich ❤
 BLT Salad ","Garden Pasta Salad 
 Mashed Potatoes 
 Asparagus in Brown Butter ",Chocolate Peanut Butter Cake,
@@ -331,46 +331,46 @@ Asparagus in Brown Butter ",Chocolate Peanut Butter Cake,
 Scrambled Eggs 
 Scrapple ",,,,,
 3,Sat,Lunch,,Chicken Rice Soup ,"Crispy Chicken Sandwich 
-Tuna Salad Sandwich ?
+Tuna Salad Sandwich ❤
 Steak Caesar Salad 
-Herb Baked Chicken ?","Tater Tots 
+Herb Baked Chicken ❤","Tater Tots 
 Buttered Corn 
 Mashed Potatoes ",,
 3,Sat,Dinner,,"Apple Salad 
-Chicken Rice Soup ","Sherry Beef Tips over Pasta ?
+Chicken Rice Soup ","Sherry Beef Tips over Pasta ❤
 Shrimp Alfredo over Pasta 
-Tuna Salad Sandwich ?
+Tuna Salad Sandwich ❤
 Steak Caesar Salad ","Garlic Bread 
 Mashed Potatoes 
 California Vegetable Blend 
 Buttered Corn ",Tiramisu,
 4,Sun,Breakfast,"Oatmeal 
 Scrambled Eggs ",,,,,
-4,Sun,Lunch,,Cranberry Orange Relish ,"Shredded Roast Turkey Breast w/Gravy ?
-Parm Crusted Tilapia ?
+4,Sun,Lunch,,Cranberry Orange Relish ,"Shredded Roast Turkey Breast w/Gravy ❤
+Parm Crusted Tilapia ❤
 Ham & Swiss Sandwich 
-Oriental Shrimp Salad ?","Mashed Potatoes 
+Oriental Shrimp Salad ❤","Mashed Potatoes 
 Honey Glazed Carrots 
 Steamed Broccoli 
 Bread Stuffing ",,
 4,Sun,Dinner,,Beef Vegetable Soup ,"Goulash 
 Ham & Swiss Sandwich 
-Oriental Shrimp Salad ?","Garlic Bread 
+Oriental Shrimp Salad ❤","Garlic Bread 
 Mashed Sweet Potatoes 
 Steamed Broccoli ",Apple Pie,
 4,Mon,Breakfast,"Oatmeal 
 Eggs to Order 
 Cream Chipped Beef ",,,,,
 4,Mon,Lunch,,Tuscan Meatball Soup ,"Stuffed Green Pepper 
-Chicken Salad Sandwich ?
+Chicken Salad Sandwich ❤
 Turkey Chef Salad 
-Herb Baked Chicken ?","Biscuit 
+Herb Baked Chicken ❤","Biscuit 
 Green Beans 
 Mashed Potatoes ",,
 4,Mon,Dinner,,"Ambrosia Salad 
-Tuscan Meatball Soup ","Chicken Chesapeake ?
-Grilled Pork Chop ?
-Chicken Salad Sandwich ?
+Tuscan Meatball Soup ","Chicken Chesapeake ❤
+Grilled Pork Chop ❤
+Chicken Salad Sandwich ❤
 Turkey Chef Salad ","Au Gratin Potatoes 
 Mashed Potatoes 
 Sauteed Mushrooms 
@@ -381,15 +381,15 @@ Strawberry Pancakes
 Breakfast Sausage ",,,,,
 4,Tue,Lunch,,Turkey Noodle Soup ,"Cuban Quesadilla 
 Turkey & Provolone Sandwich 
-Salmon Salad ?
-Herb Roasted Pork ?","Tater Tots 
+Salmon Salad ❤
+Herb Roasted Pork ❤","Tater Tots 
 Buttered Carrots 
 Mashed Sweet Potatoes ",,
 4,Tue,Dinner,,"Pear Salad 
-Turkey Noodle Soup ","Spaghetti w/Meat Sauce ?
-Creamy Tuscan Chicken ?
+Turkey Noodle Soup ","Spaghetti w/Meat Sauce ❤
+Creamy Tuscan Chicken ❤
 Turkey & Provolone Sandwich 
-Salmon Salad ?","Garlic Bread 
+Salmon Salad ❤","Garlic Bread 
 Mashed Sweet Potatoes 
 Roasted Brussels Sprouts 
 Buttered Spaghetti 
@@ -398,16 +398,16 @@ Buttered Carrots ",Frosted Marble Cake,
 Scrambled Eggs 
 Breakfast Potatoes ",,,,,
 4,Wed,Lunch,,Red Pepper Gouda Bisque ,"Cheeseburger 
-Seafood Salad on Croissant ?
-Harvest Salad w/Chicken ?
+Seafood Salad on Croissant ❤
+Harvest Salad w/Chicken ❤
 Hamburger ","Potato Salad 
 Green Peas 
 Mashed Potatoes ",,
 4,Wed,Dinner,,"Carrot Pineapple Raisin Salad 
-Red Pepper Gouda Bisque ","Salmon w/Honey Balsamic Glaze ?
+Red Pepper Gouda Bisque ","Salmon w/Honey Balsamic Glaze ❤
 Pork Tenderloin Diane 
-Seafood Salad on Croissant ?
-Harvest Salad w/Chicken ?","Wild Rice Blend 
+Seafood Salad on Croissant ❤
+Harvest Salad w/Chicken ❤","Wild Rice Blend 
 Mashed Potatoes 
 Almond Buttered Broccoli 
 Green Peas ",Egg Custard Pie,
@@ -418,7 +418,7 @@ Bacon ",,,,,
 4,Thu,Lunch,,Stuffed Pepper Soup ,"Pepperoni Pizza 
 Hot Dog w/Sauerkraut 
 Apple Cranberry Spinach Salad w/Chicken 
-Herb Baked Fish ?","Steamed Cauliflower 
+Herb Baked Fish ❤","Steamed Cauliflower 
 Mashed Sweet Potatoes ",,
 4,Thu,Dinner,,"Fresh Pineapple 
 Stuffed Pepper Soup ","Shepherd's Pie 
@@ -433,7 +433,7 @@ Sausage Patty ",,,,,
 4,Fri,Lunch,,Cheddar Broccoli Soup ,"Shrimp Fried Rice 
 Ham & Swiss Sandwich 
 BLT Salad 
-Herb Baked Fish ?","Egg Roll 
+Herb Baked Fish ❤","Egg Roll 
 Roasted Squash Blend 
 Mashed Potatoes ",,
 4,Fri,Dinner,,"Rosy Red Applesauce 
@@ -448,15 +448,15 @@ Roasted Squash Blend ",Pumpkin Spice Cake,
 Scrambled Eggs 
 Sausage Gravy & Biscuit ",,,,,
 4,Sat,Lunch,,Creamy White Chicken Chili ,"Hot Meatloaf Sandwich w/Gravy 
-Egg Salad Sandwich ?
+Egg Salad Sandwich ❤
 Chicken Caesar Salad 
-Herb Baked Fish ?","Mashed Potatoes 
+Herb Baked Fish ❤","Mashed Potatoes 
 Buttered Corn 
 Mashed Sweet Potatoes ",,
 4,Sat,Dinner,,"Mediterranean Chickpea Salad 
 Creamy White Chicken Chili ","Sweet & Sour Pork over Rice 
-Chicken Piccata over Rice ?
-Egg Salad Sandwich ?
+Chicken Piccata over Rice ❤
+Egg Salad Sandwich ❤
 Chicken Caesar Salad ","White Rice 
 Mashed Sweet Potatoes 
 Spinach Toscana 
